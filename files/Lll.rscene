@@ -1,0 +1,36 @@
+{
+"ambientIntensity": 1,
+"gameObjects": [
+	{
+		"components": [
+			{
+				"class": "org.catrobat.catroid.raptor.RenderComponent",
+				"modelFileName": "untitled.glb"
+			}
+		],
+		"id": "Empty",
+		"name": "Empty",
+		"transform": {
+			"position": {
+				"x": 0,
+				"y": 0,
+				"z": 0
+			},
+			"rotation": {
+				"w": 1,
+				"x": 0,
+				"y": 0,
+				"z": 0
+			},
+			"scale": {
+				"x": 1,
+				"y": 1,
+				"z": 1
+			}
+		}
+	}
+],
+"skyB": 1,
+"skyG": 0.68235296,
+"skyR": 0.3647059
+}
